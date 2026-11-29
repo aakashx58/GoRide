@@ -1,0 +1,6 @@
+{
+  "name": "GoRide",
+  "description": "See the rides around you live. Tap anywhere on the city to set where you are going, then hold to book.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
