@@ -2,6 +2,8 @@
 
 AI Studio applet built with [Next.js](https://nextjs.org) 15, React 19, Tailwind CSS 4, and Bun.
 
+<img width="1915" height="894" alt="image" src="https://github.com/user-attachments/assets/13075c87-855c-4780-84da-b33c2c65d7d3" />
+
 ## Getting Started
 
 ### Prerequisites
